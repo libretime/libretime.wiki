@@ -4,11 +4,32 @@ The main focus of this is list is that it contains the needed links to figure ou
 
 In cases where distros already have a package we prefer to work with the existing upstream and try getting that bumped.
 
-| Package | LibreTime Bug(s) | Debian Name | Debian PTS<sup>1</sup> | 3rd Party Deb Build | Fedora Name  | Fedora Packages<sup>2</sup> | 3rd Party CentOS Build |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| silan | [#177](https://github.com/LibreTime/libretime/issues/177), [#193](https://github.com/LibreTime/libretime/issues/193) | silan | [PTS](https://tracker.debian.org/pkg/silan) |  | silan<sup>3</sup> | | [RaBe APEL](https://build.opensuse.org/package/show/home:radiorabe:audio/silan) |
-| liquidsoap | [#192](https://github.com/LibreTime/libretime/issues/192) | liquidsoap | [PTS](https://tracker.debian.org/pkg/liquidsoap) | | liquidsoap<sup>3</sup> | | [RaBe LSD](https://build.opensuse.org/package/show/home:radiorabe:liquidsoap/liquidsoap) |
+# [silan](https://github.com/x42/silan)
+
+| Distro | Link |
+| ---- | ---- |
+| Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/silan), [NMU bug<sup>3</sup>](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=855319) |
+| Ubuntu<sup>1</sup> | [launchpad](https://launchpad.net/ubuntu/+source/silan) |
+| 3rd party .deb | [provisional libretime NMU build](https://github.com/LibreTime/libretime/issues/177#issuecomment-299195796), [sourcefabric](http://apt.sourcefabric.org/) |
+| CentOS<sup>2</sup> | |
+| Fedora EPEL<sup>2</sup> | |
+| 3rd party RPM | [RaBe APEL](https://build.opensuse.org/package/show/home:radiorabe:audio/silan) |
+
+LibreTime Bugs: [#177](https://github.com/LibreTime/libretime/issues/177), [#193](https://github.com/LibreTime/libretime/issues/193), [#197](https://github.com/LibreTime/libretime/issues/197)
+
+# [liquidsoap](http://liquidsoap.fm/)
+
+| Distro | Link |
+| ---- | ---- |
+| Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/liquidsoap) |
+| Ubuntu<sup>1</sup> | [launchpad](https://tracker.debian.org/pkg/liquidsoap) |
+| 3rd party .deb |
+| CentOS<sup>2</sup> | 
+| Fedora EPEL<sup>2</sup> | 
+| 3rd party RPM | [RaBe LSD](https://build.opensuse.org/package/show/home:radiorabe:liquidsoap/liquidsoap)
+
+LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
 
 * <sup>1</sup> No link means there is no package available
-* <sup>2</sup> No link means no package available. Once it is available it needs to be mapped to Fedora in https://release-monitoring.org/ for Fedora (and by extension CentOS)
-* <sup>3</sup> provisional since the package is not in the distro
+* <sup>2</sup> No link means no package available. Once it is available it needs to be mapped to Fedora in https://release-monitoring.org/ for Fedora and Fedora EPEL. Once a package is in Fedora rawhide a epel7 branch can be requested for the package. All of this will probably not get much traction unless a large RHEL customer decides to use LibreTime.
+* <sup>3</sup>[Non maintainer uploads (NMU)](https://wiki.debian.org/NonMaintainerUpload) are a way to submit patches against Debian and contrib/non-free without becoming maintainer of a package
