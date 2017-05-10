@@ -8,6 +8,7 @@ In cases where distros already have a package we prefer to work with the existin
 
 | Distro | Link |
 | ---- | ---- |
+| Status | Bump with patch fixes needed for 0.3.3 on Debian/Ubuntu, CentOS package should move to Nux Dextop since ffmpeg is from there |
 | Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/silan), [NMU bug<sup>3</sup>](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=855319) |
 | Ubuntu<sup>1</sup> | [launchpad](https://launchpad.net/ubuntu/+source/silan) |
 | 3rd party .deb | [provisional libretime NMU build](https://github.com/LibreTime/libretime/issues/177#issuecomment-299195796), [sourcefabric](http://apt.sourcefabric.org/) |
@@ -21,6 +22,7 @@ LibreTime Bugs: [#177](https://github.com/LibreTime/libretime/issues/177), [#193
 
 | Distro | Link |
 | ---- | ---- |
+| Status | Needs bumping on Debian/Ubuntu and an `ocaml-ssl` update on CentOS |
 | Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/liquidsoap) |
 | Ubuntu<sup>1</sup> | [launchpad](https://tracker.debian.org/pkg/liquidsoap) |
 | 3rd party .deb |
