@@ -6,7 +6,9 @@ In cases where distros already have a package we prefer to work with the existin
 
 # [silan](https://github.com/x42/silan)
 
-| Distro | Link |
+LibreTime Bugs: [#177](https://github.com/LibreTime/libretime/issues/177), [#193](https://github.com/LibreTime/libretime/issues/193), [#197](https://github.com/LibreTime/libretime/issues/197)
+
+|      | Info |
 | ---- | ---- |
 | Status | Bump with patch fixes needed for 0.3.3 on Debian/Ubuntu, CentOS package should move to Nux Dextop since ffmpeg is from there |
 | Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/silan), [NMU bug<sup>3</sup>](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=855319) |
@@ -16,11 +18,11 @@ In cases where distros already have a package we prefer to work with the existin
 | Fedora EPEL<sup>2</sup> | |
 | 3rd party RPM | [RaBe APEL](https://build.opensuse.org/package/show/home:radiorabe:audio/silan) |
 
-LibreTime Bugs: [#177](https://github.com/LibreTime/libretime/issues/177), [#193](https://github.com/LibreTime/libretime/issues/193), [#197](https://github.com/LibreTime/libretime/issues/197)
-
 # [liquidsoap](http://liquidsoap.fm/)
 
-| Distro | Link |
+LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
+
+|      | Info |
 | ---- | ---- |
 | Status | Needs bumping on Debian/Ubuntu and an `ocaml-ssl` update on CentOS |
 | Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/liquidsoap) |
@@ -30,7 +32,11 @@ LibreTime Bugs: [#177](https://github.com/LibreTime/libretime/issues/177), [#193
 | Fedora EPEL<sup>2</sup> | 
 | 3rd party RPM | [RaBe LSD](https://build.opensuse.org/package/show/home:radiorabe:liquidsoap/liquidsoap)
 
-LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
+# [python-rgain](https://bitbucket.org/fk/rgain)
+
+|      | Info |
+| ---- | ---- |
+| Status | No longer maintained by upstream, either someone steps up or we replace rgain when it breaks |
 
 ----
 
