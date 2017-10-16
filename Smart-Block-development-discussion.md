@@ -12,7 +12,13 @@ The reason I'm creating a wiki for it is because I plan on doing things like exp
 * Get rid of static smartblock because it isn't very useful and replace it with the ability to create a playlist based upon the smartblock. Smartblocks could then be used as playlist generators but would remain a set of criteria.
 * Add an option for the smartblock to Offset the choice of tracks by X # of items. This would be useful in the case of smartblocks sorted by "newest" or "oldest". One producer schedules the newest show followed by the previous weeks show. There is no way of doing that currently with the sort options as they stand.
 
-# Collections vs. Smartblocks
+## Additional feature requests pulled from the issue queue
+* Prevent a smartblock from scheduling the same track one after another even when allowing duplicate smartblocks [issue #326](https://github.com/LibreTime/libretime/issues/326) 
+* Provide a mechanism to splice multiple smartblocks together by inserting a different smartblock every X # of items [issue #335](https://github.com/LibreTime/libretime/issues/335)
+* Provide Import/Export functionality for Smartblocks -[Issue #94](https://github.com/LibreTime/libretime/issues/94)
+* Make smartblock matching criteria break on specific words vs. matching phrases internal to words [Issue #63](https://github.com/LibreTime/libretime/issues/63)
+
+# Collections vs. Smartblocks (ie the future of smartblocks)
 
 The idea has been floated that it might make sense to rethink the way smartblocks are built to separate the # of items and order from the actual criteria. The central focus being the creation of a "collection" which would consist of a saved set of criteria that designate tracks. This would allow the filtering of the tracks table based upon whether it was in a Collection. For instance if you setup a collection called "Station IDs" there would be a drop down menu available from the tracks page called "filter by collection" and if you select Station IDs, it would only show all of the tracks that meet that criteria.
 
