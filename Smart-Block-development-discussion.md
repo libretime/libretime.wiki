@@ -2,7 +2,7 @@ This is kind of a scratch page to explain how smartblocks currently work outside
 
 The reason I'm creating a wiki for it is because I plan on doing things like explaining both the backend PHP coding way it is setup and also outlining the various feature requests we've had.
 
-# Feature Request notes
+## Feature request notes
 These came from a WCRS-LP & WGRN-LP meeting with 2 station producers who have been responsible in the past for scheduling everything via Airtime and are providing feedback as to how the functionality could be improved. As of now no "issues" have been opened for these this is a raw note dump. 
 
 * Add a preview tracks button that will display tracks meeting current smartblock criteria to avoid the need to set a block to static and click generate to "preview" it. 
