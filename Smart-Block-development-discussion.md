@@ -1,0 +1,1 @@
+This is kind of a scratch page for me to explain how smartblocks currently work outside of the documentation and to share some ideas regarding possible modifications. The reason I'm creating a wiki for it is because I plan on doing things like explaining both the backend PHP coding way it is setup and also outlining the various feature requests we've had.
