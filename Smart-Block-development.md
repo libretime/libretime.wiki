@@ -5,7 +5,6 @@ The reason I'm creating a wiki for it is because I plan on doing things like exp
 ## Feature request notes
 These came from a WCRS-LP & WGRN-LP meeting with 2 station producers who have been responsible in the past for scheduling everything via Airtime and are providing feedback as to how the functionality could be improved. As of now no "issues" have been opened for these this is a raw note dump. 
 
-* Re-enable the display of the number of items that meet the criteria. This code was for some reason disabled in the version of airtime our code is based off of but still exists in the codebase.
 * Create a limited playback function that would play a track for X # of minutes and then cut off if it went over. Useful for insertion of spots onto the end of a show but not necessarily.
 * If Else smartblock scheduling. Basically if a smartblock is empty then schedule another smartblock instead. This would be useful for the case of repeating shows where there isn't a episode uploaded in the last week. You could then instead opt to include a random show or select from a pool of evergreen shows.
 * Regex based string matching for criteria
@@ -15,9 +14,10 @@ These came from a WCRS-LP & WGRN-LP meeting with 2 station producers who have be
 
 ## Added to the issue queue from the above list
 * Add a preview tracks button that will display tracks meeting current smartblock criteria to avoid the need to set a block to static and click generate to "preview" it. [issue #363](https://github.com/LibreTime/libretime/issues/363) 
+* Re-enable the display of the number of items that meet the criteria. This code was for some reason disabled in the version of airtime our code is based off of but still exists in the codebase. [issue #366](https://github.com/LibreTime/libretime/issues/366)
 
 ## Additional feature requests pulled from the issue queue
-* Prevent a smartblock from scheduling the same track one after another even when allowing duplicate smartblocks [issue #326](https://github.com/LibreTime/libretime/issues/326) 
+* Prevent a smartblock from scheduling the same track one after another even when allowing duplicate smartblocks [issue #326](https://github.com/LibreTime/libretime/issues/326)
 * Provide a mechanism to splice multiple smartblocks together by inserting a different smartblock every X # of items [issue #335](https://github.com/LibreTime/libretime/issues/335)
 * Provide Import/Export functionality for Smartblocks -[Issue #94](https://github.com/LibreTime/libretime/issues/94)
 * Make smartblock matching criteria break on specific words vs. matching phrases internal to words [Issue #63](https://github.com/LibreTime/libretime/issues/63)
