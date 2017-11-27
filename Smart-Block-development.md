@@ -11,6 +11,7 @@ These came from a WCRS-LP & WGRN-LP meeting with 2 station producers who have be
 * Make a smartblock that is limited to the time remaining unscheduled in a show. This would be a truly smartblock that would expand to fill any dead air remaining in a show vs. requiring a preset x # of items or x # of minutes without repeating the whole playlist.
 * Get rid of static smartblock because it isn't very useful and replace it with the ability to create a playlist based upon the smartblock. Smartblocks could then be used as playlist generators but would remain a set of criteria.
 * Add an option for the smartblock to Offset the choice of tracks by X # of items. This would be useful in the case of smartblocks sorted by "newest" or "oldest". One producer schedules the newest show followed by the previous weeks show. There is no way of doing that currently with the sort options as they stand.
+* Prevent the repetition of tracks within smartblocks that are all under the same show - this would allow for more flexible playlists that don't repeat themselves - but might be tricky to program
 
 ## Added to the issue queue from the above list
 * Add a preview tracks button that will display tracks meeting current smartblock criteria to avoid the need to set a block to static and click generate to "preview" it. [issue #363](https://github.com/LibreTime/libretime/issues/363) 
