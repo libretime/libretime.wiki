@@ -10,8 +10,10 @@ How playlists are added to shows
 4. insertAfter runs in the schedule - the filesToInsert parameter is always null (unless being called by moveItem w/ uses it) and this is explicitly cleared unless the $moveAction parameter is also called ) this results in a forLoop retrieiving the mediaItems with retrieveMediaFiles
 5. retrieveMediaFiles - branches based upon 4 types (audioclip, playlist, stream, and block) 
 6. for playlists A new playlist object is constructed based upon the id and getContents is ran
-7. getContents is a gnarly SQL query that results in an array of Rows based upon the contents of the playlist 
-*More to follow
+7. getContents is a gnarly SQL query that results in an array of Rows gets the entire playlist as a two dimensional array, sorted in order of play.
+8. If it's type 2 item it's a block and then it looks through the content (if it's static otherwise it pulls dynamic files which pulls getListOfFilesUnderLimit
+9. GetListOfFilesUnderLimit -> first gets a list of files that meet the criteria which creates a PropelOnDemandCollection based upon a SQL query determined by the Criteria set the list of files under limit is added to an InsertList until the algorithm criteria for the block being full is finished.
+
 
 
 * Types - stored in the Type field in the database - type 0 is a playlist with only media files
