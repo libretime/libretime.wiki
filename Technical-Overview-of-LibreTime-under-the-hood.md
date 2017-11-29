@@ -14,6 +14,10 @@ How playlists are added to shows
 8. If it's type 2 item it's a block and then it looks through the content (if it's static otherwise it pulls dynamic files which pulls getListOfFilesUnderLimit
 9. GetListOfFilesUnderLimit -> first gets a list of files that meet the criteria which creates a PropelOnDemandCollection based upon a SQL query determined by the Criteria set the list of files under limit is added to an InsertList until the algorithm criteria for the block being full is finished.
 
-
-
 * Types - stored in the Type field in the database - type 0 is a playlist with only media files
+
+Library
+
+The library shows "all" of the files in the database.
+It uses a javascript library called datatables and we are currently dependent upon a legacy version that has been customized by previous developers. Most of the custom library code is in the js/airtime/library/library.js file. It does a ajax query to Library/contents-feed which is part of the LibraryController.
+This calls the searchLibraryFiles function on the StoredFile object and returns the tracks.
