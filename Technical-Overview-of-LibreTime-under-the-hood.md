@@ -19,5 +19,7 @@ How playlists are added to shows
 Library
 
 The library shows "all" of the files in the database.
-It uses a javascript library called datatables and we are currently dependent upon a legacy version that has been customized by previous developers. Most of the custom library code is in the js/airtime/library/library.js file. It does a ajax query to Library/contents-feed which is part of the LibraryController.
-This calls the searchLibraryFiles function on the StoredFile object and returns the tracks.
+1. It uses a javascript library called datatables and we are currently dependent upon a legacy version that has been customized by previous developers. Most of the custom library code is in the js/airtime/library/library.js file.
+2. It does a ajax query to Library/contents-feed which is part of the LibraryController.
+3. This calls the searchLibraryFiles function on the StoredFile object and does some query building it calls DataTables.findEntries
+4. findEntries adds the WHERE clause to the query with the AdvSearch and cycles through the terms and returns an array of matching tracks.
