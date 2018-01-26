@@ -10,7 +10,7 @@ LibreTime Bugs: [#177](https://github.com/LibreTime/libretime/issues/177), [#193
 
 |      | Info |
 | ---- | ---- |
-| Status | Bump with patch fixes needed for 0.3.3 on Debian/Ubuntu, CentOS package should move to Nux Dextop since ffmpeg is from there |
+| Status | CentOS package should move to Nux Dextop since ffmpeg is from there |
 | Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/silan) |
 | Ubuntu<sup>1</sup> | [launchpad](https://launchpad.net/ubuntu/+source/silan) |
 | 3rd party .deb | [provisional libretime NMU build](https://github.com/LibreTime/libretime/issues/177#issuecomment-299195796), [sourcefabric](http://apt.sourcefabric.org/) |
