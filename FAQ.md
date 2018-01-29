@@ -4,4 +4,4 @@ Not all songs but it happens more often than not.
 
 **Answer**
 This is a common problem in Libretime and Airtime and it is due to a broken Silan package is some Linux Distros.
-See the Release notes for version 3.0.0 alpha here.. https://github.com/LibreTime/libretime/releases 
+See the Release notes, 'Known Issues' for version 3.0.0 alpha here.. https://github.com/LibreTime/libretime/releases 
