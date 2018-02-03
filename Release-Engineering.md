@@ -9,3 +9,9 @@ The aims is to ship a release roughly every 3 months which leads to the followin
 * 3.0.0-alpha.4 = 3. Feb 2018
 * 3.0.0-alpha.5 = first week of may 2018
 * 3.0.0-alpha.6 = first week of august 2018
+
+## Debian packaging
+* See the [libretime-debian-packaging repository](https://github.com/LibreTime/libretime-debian-packaging).
+
+## RPM packaging
+* Is currently done on the *unsupported* OBS [home:radiorabe:airtime OBS repo](https://build.opensuse.org/project/show/home:radiorabe:airtime).
