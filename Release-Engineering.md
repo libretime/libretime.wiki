@@ -6,6 +6,6 @@ The actual release is done through the GitHub web interface by clicking the gree
 
 The aims is to ship a release roughly every 3 months which leads to the following release schedule.
 
-* 2.0.0-alpha.4 = 3. Feb 2018
-* 2.0.0-alpha.5 = first week of may 2018
-* 2.0.0-alpha.6 = first week of august 2018
+* 3.0.0-alpha.4 = 3. Feb 2018
+* 3.0.0-alpha.5 = first week of may 2018
+* 3.0.0-alpha.6 = first week of august 2018
