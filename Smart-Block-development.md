@@ -30,3 +30,15 @@ The idea has been floated that it might make sense to rethink the way smartblock
 The advanced search criteria available via the drop-down triangle on the right of search bar was also unknown to the users of LibreTime and could help filter the tracks if it was known and included all of the potential fields you might want to filter by.
 
 The idea was discussed as to whether the smartblock should be modified to select from a specific collection vs. including the criteria below the page. Or if the criteria could also be used to designate "in collection X" as another one of the fields. At this point in the discussion the idea was muddled enough that there was no consensus on the best way forward and it was agreed that the existing functionality should be improved as the low-lying fruit vs. overhauling the setup in a way that would add further confusion.
+
+# Time Remaining in Show Instance Smartblock
+This is potentially a useful way to make a smartblock repeat until it fills a show thus enabling variable length primary shows without dead air.
+
+The challenge is getting the [code](https://github.com/LibreTime/libretime/blob/ecac7947477243bc92304307d5d7bdd26d0b47de/airtime_mvc/application/models/Scheduler.php#L791-L795) in Scheduler to interact with the show instance. It calls retrieveMediaFiles which branches and eventually calls getListOfFilesUnderLimit (for adding smartblocks) and it gets its time or item length from [getListofFilesMeetCriteria](https://github.com/LibreTime/libretime/blob/ecac7947477243bc92304307d5d7bdd26d0b47de/airtime_mvc/application/models/Block.php#L1470). So the question is how can [this code](https://github.com/LibreTime/libretime/blob/ecac7947477243bc92304307d5d7bdd26d0b47de/airtime_mvc/application/models/Block.php#L1604-L1614) be modified to access the show instance that it is scheduling inside of and set a limit based upon the time remaining in the show. It would be simple enough to add a new modifer that says something like remaining but it is a question of how this modifier would determine the amount of time remaining in a show when it is called. 
+
+Here is the chain of functions to see if there is a way to add or determine context here. 
+**showInstance::addPlaylistToShow** -> **scheduler::schedulerAfter** -> **scheduler::insertAfter** -> this iterates over foreach mediaItem and runs **scheduler::retrieveMediaFiles** ->  which branches on type and for dynamic smartblocks it runs **block::getListOfFilesUnderLimit** -> this iterates until it meets a item or time limit of items it receives from -> **block::getListOfFilesMeetCriteria**
+
+**$scheduleItems** contains the instance_id as the 2nd item in an array and it exists in **insertAfter** but isn't passed to **retrieveMediaFiles** -- so something would need to be done to make that function aware of the **showInstance** context, perhaps by adding the showID as a 3rd parameter. And it also gets into Application_Model_Playlist - so yeah this is the place that needs to be modified to make this functionality work but it is already a pretty convoluted function so some thought needs to go into the best way to handle this.
+
+
