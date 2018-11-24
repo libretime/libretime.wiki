@@ -42,4 +42,4 @@ LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
 
 <sup>1</sup> No link means there is no package available.
 
-<sup>2</sup> No link means no package available. Once it is available it needs to be mapped to Fedora in https://release-monitoring.org/ for Fedora and Fedora EPEL. Once a package is in Fedora rawhide a epel7 branch can be requested for the package. All of this will understandably not get much traction unless a large RHEL customer decides to use LibreTime.
+<sup>2</sup> No link means no package available. Once it is available it needs to be mapped to Fedora in https://release-monitoring.org/ for Fedora and Fedora EPEL. Once a package is in Fedora rawhide a epel7 branch can be requested for the package. All of this will understandably not get much traction unless a large RHEL customer decides to use LibreTime. Please look at the [libretime-rpm-packaging issues](https://github.com/LibreTime/libretime-rpm-packaging/issues) to get a current overview of the needed packages.
