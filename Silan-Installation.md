@@ -1,4 +1,4 @@
-## Checking Installation
+# Checking Installation
 
 Check your version of silan by running `silan --version`. This should report `0.3.3` or higher.
 
@@ -10,7 +10,8 @@ Until this is sorted you should pre-install silan from a source you trust. If yo
 
 The following solutions have been reported to work. If they do not work, please note that it is your responsibility to get working silan packages.
 
-#### Silan from OBS build (https://github.com/LibreTime/libretime/issues/177#issuecomment-299195796)
+# Workarounds
+## Silan from OBS build (https://github.com/LibreTime/libretime/issues/177#issuecomment-299195796)
 Works for all relevant Debian and Ubuntu distros and installs silan `0.3.3~nmu1`.
 
 ```bash
@@ -39,7 +40,7 @@ apt-get update
 # install silan 0.3.3 from obs packages
 apt-get install silan
 ```
-#### Local armhf builds for Raspberry Pi 3 (https://github.com/LibreTime/libretime/issues/214#issuecomment-305988355)
+## Local armhf builds for Raspberry Pi 3 (https://github.com/LibreTime/libretime/issues/214#issuecomment-305988355)
 Since build.opensuse.org can't build Debian packages on arm due to missing dependencies, the `0.3.3~nmu1` arm package was built in a docker crossdev environment. This is reported to work on Debian Jessie on a Raspberry Pi 3 Model B.
 
 ```bash
@@ -48,7 +49,7 @@ tar xvf silan_0.3.3.nmu1_armhf.deb.tar.gz
 sudo dpkg -i silan_0.3.3~nmu1_armhf.deb
 ```
 
-#### Legacy upstream silan packages (https://github.com/LibreTime/libretime/issues/197)
+## Legacy upstream silan packages (https://github.com/LibreTime/libretime/issues/197)
 Legacy upstream hosts patched packages for Ubuntu Trusty on `apt.sourcefabric.org`. They install as `0.3.2~trusty~sfo-1`.
 
 ```bash
@@ -62,7 +63,7 @@ sudo apt-get update
 sudo apt-get install --reinstall silan=0.3.2~trusty~sfo-1
 ```
 
-#### Remove silan completely (https://github.com/LibreTime/libretime/issues/193#issuecomment-299174997)
+## Remove silan completely (https://github.com/LibreTime/libretime/issues/193#issuecomment-299174997)
 It is worth mentioning that you can disable cue point detection by removing silan from the system. 
 
 ```bash
