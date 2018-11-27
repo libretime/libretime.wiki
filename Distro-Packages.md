@@ -39,7 +39,7 @@ LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
 | Status | No longer maintained by upstream, either someone steps up or we replace rgain when it breaks |
 
 
-# 
+# [mutagen](https://github.com/quodlibet/mutagen)
 
 |      | Info |
 | ---- | ---- |
