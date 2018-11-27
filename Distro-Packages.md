@@ -47,7 +47,7 @@ LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
 | Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/mutagen) |
 | Ubuntu<sup>1</sup> | [launchpad](https://launchpad.net/ubuntu/+source/mutagen) |
 | 3rd party .deb | -
-| CentOS<sup>2</sup> | [r-m.o](https://release-monitoring.org/project/3931/)
+| CentOS<sup>2</sup> | [r-m.o](https://release-monitoring.org/project/3931/), [pkgs.org](https://pkgs.org/download/python-mutagen)
 | Fedora EPEL<sup>2</sup> | -
 | 3rd party RPM | -
 ----
