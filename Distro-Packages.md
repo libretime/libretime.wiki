@@ -38,6 +38,18 @@ LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
 | ---- | ---- |
 | Status | No longer maintained by upstream, either someone steps up or we replace rgain when it breaks |
 
+
+# 
+
+|      | Info |
+| ---- | ---- |
+| Status | Might have version conflict/need code updates |
+| Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/mutagen) |
+| Ubuntu<sup>1</sup> | [launchpad](https://launchpad.net/ubuntu/+source/mutagen) |
+| 3rd party .deb | -
+| CentOS<sup>2</sup> | [r-m.o](https://release-monitoring.org/project/3931/)
+| Fedora EPEL<sup>2</sup> | -
+| 3rd party RPM | -
 ----
 
 <sup>1</sup> No link means there is no package available.
