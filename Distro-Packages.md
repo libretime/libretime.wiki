@@ -55,3 +55,13 @@ LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
 <sup>1</sup> No link means there is no package available.
 
 <sup>2</sup> No link means no package available. Once it is available it needs to be mapped to Fedora in https://release-monitoring.org/ for Fedora and Fedora EPEL. Once a package is in Fedora rawhide a epel7 branch can be requested for the package. All of this will understandably not get much traction unless a large RHEL customer decides to use LibreTime. Please look at the [libretime-rpm-packaging issues](https://github.com/LibreTime/libretime-rpm-packaging/issues) to get a current overview of the needed packages.
+
+# Support Matrix
+
+| Distro | PHP | Liquidsoap | Silan | Works with LT |
+|--------|-----|------------|-------|---------------|
+| Debian 8 'Jessie' | 5.6 (Working) | 1.1.1 (Broken) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | No |
+| Debian 9 'Stretch' | 7.0 (Working) | 1.1.1 (Broken) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | No |
+| Debian 10 'Buster' | 7.3 (Broken) | 1.3.3 (Working) | 0.4.0 (Working) | No |
+| Ubuntu 16.04 | 7.0 (Working) | 1.1.1-7.2u1 (Working) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | Yes |
+| Ubuntu 18.04 | 7.2 (Broken) | 1.1.1-7.2u1 (Working) | 0.3.3 (Working) | No |
