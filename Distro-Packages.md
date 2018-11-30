@@ -64,4 +64,4 @@ LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
 | Debian 9 'Stretch' | 7.0 (Working) | 1.1.1 (Broken) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | No |
 | Debian 10 'Buster' | 7.3 (Broken) | 1.3.3 (Working) | 0.4.0 (Working) | No |
 | Ubuntu 16.04 | 7.0 (Working) | 1.1.1-7.2u1 (Working) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | Yes |
-| Ubuntu 18.04 | 7.2 (Broken) | 1.1.1-7.2u1 (Working) | 0.3.3 (Working) | No |
+| Ubuntu 18.04 | 7.2 (Broken, [works using PPA](https://launchpad.net/~ondrej/+archive/ubuntu/php) | 1.1.1-7.2u1 (Working) | 0.3.3 (Working) | Yes |
