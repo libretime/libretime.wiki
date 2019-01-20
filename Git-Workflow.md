@@ -2,7 +2,7 @@
 
 Here is the git workflow I mostly use when you see me (@hairmare) force pushing.
 
-```
+```bash
 cd libretime-working-copy
 
 # get master up to date before I start features
