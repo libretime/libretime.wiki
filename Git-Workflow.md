@@ -44,7 +44,8 @@ git commit --amend
 # 3. I force push to the fork
 git push <forkame> --force-with-lease
 
-# I repeat this until I am ready to open a PR. I try to keep force-pushing on open PRs at a minimum.
+# I repeat this until I am ready to open a PR. I try to keep force-pushing on open
+# PRs at a minimum.
 
 # If a PR is open and needs rebasing I do the following steps.
 # 1. temporarily switch to master
@@ -58,9 +59,12 @@ git rebase master
 # 5. if all went well, force push back up
 git push <forkame> --force-with-lease
 
-# All of this only works when I'm the only one commiting on a branch, if the branch has commits by others I use the traditional merge model
+# All of this only works when I'm the only one commiting on a branch, if the branch
+# has commits by others I use the traditional merge model
 
-# one last thing, if anything goes wrong and you realize you're last rebase made thing worse and you'd like the old one back... first of all learn to reflog, that gets you out of practically every situation
+# one last thing, if anything goes wrong and you realize you're last rebase made
+# thing worse and you'd like the old one back... first of all learn to reflog, that
+# gets you out of practically every situation
 git reflog --help
 # or if you still know the sha sum of the old branch (ie. from github in an open PR)
 # (on a clean working copy)
