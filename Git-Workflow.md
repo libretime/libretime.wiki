@@ -1,6 +1,8 @@
 ## Force Push Flow
 
-Here is the git workflow I mostly use when you see me (@hairmare) force pushing.
+Here is the git workflow I mostly use when you see me (@hairmare) force pushing. 
+
+Buyers beware, if something goes wrong I'm ready to `git reflog` my way out of issues.
 
 ```bash
 cd libretime-working-copy
@@ -35,11 +37,11 @@ git push <forkname>
 # Now I wait for travis and maybe do more local testing
 # If something is still wrong with the code I often amend/force-push
 
-# 1. I fix the code and the stage the fix
+# 1. I fix the code and then stage the fix
 git add -p
 # 2. I add the fix to the previous commit by rewriting the commit
 git commit --amend
-# 3. I force push to the for
+# 3. I force push to the fork
 git push <forkame> --force-with-lease
 
 # I repeat this until I am ready to open a PR. I try to keep force-pushing on open PRs at a minimum.
@@ -57,4 +59,11 @@ git rebase master
 git push <forkame> --force-with-lease
 
 # All of this only works when I'm the only one commiting on a branch, if the branch has commits by others I use the traditional merge model
+
+# one last thing, if anything goes wrong and you realize you're last rebase made thing worse and you'd like the old one back... first of all learn to reflog, that gets you out of practically every situation
+git reflog --help
+# or if you still know the sha sum of the old branch (ie. from github in an open PR)
+# (on a clean working copy)
+git reset --hard <shasum>
+git checkout -b <newbranch>
 ```
