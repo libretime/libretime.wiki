@@ -15,7 +15,7 @@ Pages in dire need of update:
 * [Library](http://libretime.org/manual/library/) - needs info on Auto Playlists and smartblock updates (maybe should be easier for find Smart Blocks and Web Streams from main menu vs. hidden under Library)
 * [Calendar](http://libretime.org/manual/calendar/) - UPDATED - could use a little bit more info on automatic playlists
 * [Listen](http://libretime.org/manual/listen/) - probably ok but could use new screenshots
-* [Help](http://libretime.org/manual/help/) - needs links to LibreTime 
+* ~[Help](http://libretime.org/manual/help/) - needs links to LibreTime~ (DONE)
 * [Recording](http://libretime.org/manual/recording-shows/) - currently not supported by LibreTime - needs info regarding this
 * [Install](http://libretime.org/install/) - should refer to ./install -fiap for most purposes
 * [Preparing Server](http://libretime.org/manual/preparing-the-server/) - need to remove reference to system / and debian squeeze as we don't support that. Possibly add info regarding distro etc.
