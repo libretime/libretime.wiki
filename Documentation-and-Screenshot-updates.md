@@ -3,9 +3,9 @@ This is an attempt to create a list of all assets and info on the LibreTime manu
 Pages in dire need of update:
 
 * [Features](http://libretime.org/features/) - is all TBD
-* [On The Air in 60 seconds](http://libretime.org/manual/on-air-in-60-seconds/) - needs instructions refined for LibreTime
-* [GettingStarted](http://libretime.org/manual/getting-started/) - remove info about Registering since we don't do that - and need to update Image assets w/ new screenshots 
-* [Systems-General](http://libretime.org/manual/preferences/) - refers to settings that don't exist like Soundcloud and e-mail settings - how do we handle e-mail w/ LibreTime ?
+* ~[On The Air in 60 seconds](http://libretime.org/manual/on-air-in-60-seconds/) - needs instructions refined for LibreTime~ (DONE)
+* ~[Getting Started](http://libretime.org/manual/getting-started/) - remove info about Registering since we don't do that - and need to update Image assets w/ new screenshots~ (DONE)
+* ~[Settings General](http://libretime.org/manual/preferences/) - refers to settings that don't exist like Soundcloud and e-mail settings~ (DONE)
 * [Users](http://libretime.org/manual/users/) - needs updated screenshots
 * [Media Folders](http://libretime.org/manual/media-folders/) - this functionality doesn't exist in LibreTime should be at least updated w/ a notice and link to PR
 * [Stream Settings](http://libretime.org/manual/stream-settings/) - at least need to update and remove Scheduled Play as we don't have that feature
