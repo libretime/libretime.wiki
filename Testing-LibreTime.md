@@ -1,10 +1,8 @@
-# Testing LibreTime
-
-## MVC
+# MVC
 
 The MVC tests are based on PHPUnit and may be found in `airtime_mvc/tests`. You can run the tests in you working copy as described below or let Travis CI run them for you on pushes.
 
-### Prepare environment
+## Prepare environment
 
 PHPUnit will need to be able to access the database and be allowed to create the `libretime_test` database. On a clean postgresql install this may be set up as follows.
 
@@ -26,11 +24,11 @@ sudo -u postgres psql -c 'GRANT CONNECT ON DATABASE libretime TO libretime;'
 sudo -u postgres psql -c 'ALTER USER libretime CREATEDB;'
 ```
 
-### Install PHPUnit 
+## Install PHPUnit 
 
 PHPUnit should have already been installed when you ran `composer install`. If you have not done so, now is the time to do so.
 
-### Run the tests
+## Run the tests
 
 ```bash
 # run all tests
@@ -41,7 +39,7 @@ cd airtime_mvc/tests
 ../../vendor/bin/phpunit --filter testEditReatingShowInstance 
 ```
 
-## Python
+# Python
 The python tests are run through nosetest. To prepare your env you should install it.
 
 ```bash
@@ -54,7 +52,7 @@ yum install -y python-nose
 
 In most cases you need to install deps before the tests can be run.
 
-### Airtime Analyzer
+## Airtime Analyzer
 ```bash
 cd python_apps/airtime_analyzer
 nosetests
