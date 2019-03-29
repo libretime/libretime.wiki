@@ -1,5 +1,4 @@
-***
-[[Home]]
+* [[Home]]
 ***
 ## Project Management
 * [[Issue Snippets]]
