@@ -1,6 +1,4 @@
-The **LibreTime Vagrant install** is the fastet way to get LibreTime up and running in a way
-to hack on its source code or to test it locally. There are two supported providers: libvirt
-and VirtualBox.
+The Vagrant install is the fastest way to get LibreTime up and running in a way to hack on its source code or to test it locally. There are two supported providers: libvirt and VirtualBox.
 
 ## Prerequisites
 
@@ -9,9 +7,7 @@ and VirtualBox.
 
 ### Virtual Box
 
-You will need to install [VirtualBox](https://www.virtualbox.org) and may want to consider
-installing [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) to update the
-guest extensions to match your host system on vagrant up.
+You will need to install [VirtualBox](https://www.virtualbox.org) and may want to consider installing [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) to update the guest extensions to match your host system on vagrant up.
 
 ```bash
 vagrant plugin install vagrant-vbguest
@@ -19,12 +15,9 @@ vagrant plugin install vagrant-vbguest
 
 ### Libvirt
 
-Setting the libvirt provider up on (Ubuntu and Debian)[#Ubuntu and Debian] is straight
-forward, using the distribution provided packages. While on
-(Other Distributions)[#Other Distributions] it can be built from within vagrant.
+Setting the libvirt provider up on (Ubuntu and Debian)[#Ubuntu and Debian] is straight forward, using the distribution provided packages. While on (Other Distributions)[#Other Distributions] it can be installed from within vagrant.
 
-If you try run a libvirt provided box after using a VirtualBox one, you will receive an
-error:
+If you try run a libvirt provided box after using a VirtualBox one, you will receive an error:
 
 ```
 Error while activating network:
@@ -33,7 +26,7 @@ Call to virNetworkCreate failed: internal error: Network is already in use by in
 
 This is fixed by stopping virtualbox and re-creating the vagrant box:
 
-```
+```bash
 sudo systemctl stop virtualbox
 vagrant destroy ubuntu-xenial
 vagrant up ubuntu-xenial --provider=libvirt
@@ -70,9 +63,7 @@ vagrant up ubuntu-xenial --provider=libvirt
 
 ## Starting LibreTime Vagrant
 
-To get started you clone the repo and run `vagrant up`. The command accepts a parameter to
-change the default provider if you have multiple installed. This can be done by appending
-`--provider=virtualbox` or `--provider=libvirt` as applicable.
+To get started you clone the repo and run `vagrant up`. The command accepts a parameter to change the default provider if you have multiple installed. This can be done by appending `--provider=virtualbox` or `--provider=libvirt` as applicable.
 
 ```bash
 git clone https://github.com/libretime/libretime.git
@@ -80,13 +71,9 @@ cd libretime
 vagrant up ubuntu-xenial
 ```
 
-If everything works out, you will find LibreTime on [port 8080](http://localhost:8080),
-icecast on [port 8000](http://localhost:8000) and the docs on
-[port 8888](http://localhost:8888).
+If everything works out, you will find LibreTime on [port 8080](http://localhost:8080), icecast on [port 8000](http://localhost:8000) and the docs on [port 8888](http://localhost:8888).
 
-Once you reach the web setup GUI you can click through it using the default values. To
-connect to the vagrant machine you can run `vagrant ssh ubuntu-xenial` in the libretime
-directory.
+Once you reach the web setup GUI you can click through it using the default values. To connect to the vagrant machine you can run `vagrant ssh ubuntu-xenial` in the LibreTime directory.
 
 ## Alternative OS installations
 
