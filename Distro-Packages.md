@@ -14,7 +14,7 @@ In cases where distros already have a package we prefer to work with the existin
 | Debian 10 'Buster' | 7.3 (Working) | 1.3.3 (Working) | 0.4.0 (Working) | Yes |
 | Ubuntu 16.04 | 7.0 (Working) | 1.1.1-7.2u1 (Working) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | Yes |
 | Ubuntu 18.04 | 7.2 (Working) | 1.1.1-7.2u1 (Working) | 0.3.3 (Working) | Yes |
-| CentOS 7 | 5.4 (Working) | 1.1.1 (Working) | None ([works using RaBe APEL](https://build.opensuse.org/project/show/home:radiorabe:audio) | Yes |
+| CentOS 7 | 5.4 (Working) | 1.1.1 (Working) | None ([works using RaBe APEL](https://build.opensuse.org/project/show/home:radiorabe:audio)) | Yes |
 
 # [silan](https://github.com/x42/silan)
 
