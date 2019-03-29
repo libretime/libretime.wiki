@@ -4,6 +4,18 @@ The main focus of this is list is that it contains the needed links to figure ou
 
 In cases where distros already have a package we prefer to work with the existing upstream and try getting that bumped.
 
+
+# Support Matrix
+
+| Distro | PHP | Liquidsoap | Silan | Works with LT |
+|--------|-----|------------|-------|---------------|
+| Debian 8 'Jessie' | 5.6 (Working) | 1.1.1 (Broken) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | No |
+| Debian 9 'Stretch' | 7.0 (Working) | 1.1.1 (Broken) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | No |
+| Debian 10 'Buster' | 7.3 (Working) | 1.3.3 (Working) | 0.4.0 (Working) | Yes |
+| Ubuntu 16.04 | 7.0 (Working) | 1.1.1-7.2u1 (Working) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | Yes |
+| Ubuntu 18.04 | 7.2 (Working) | 1.1.1-7.2u1 (Working) | 0.3.3 (Working) | Yes |
+| CentOS 7 | 5.4 (Working) | 1.1.1 (Working) | None ([works using RaBe APEL](https://build.opensuse.org/project/show/home:radiorabe:audio) | Yes |
+
 # [silan](https://github.com/x42/silan)
 
 LibreTime Bugs: [~#177~](https://github.com/LibreTime/libretime/issues/177), [~#193~](https://github.com/LibreTime/libretime/issues/193), [~#197~](https://github.com/LibreTime/libretime/issues/197)
@@ -55,13 +67,3 @@ LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
 <sup>1</sup> No link means there is no package available.
 
 <sup>2</sup> No link means no package available. Once it is available it needs to be mapped to Fedora in https://release-monitoring.org/ for Fedora and Fedora EPEL. Once a package is in Fedora rawhide a epel7 branch can be requested for the package. All of this will understandably not get much traction unless a large RHEL customer decides to use LibreTime. Please look at the [libretime-rpm-packaging issues](https://github.com/LibreTime/libretime-rpm-packaging/issues) to get a current overview of the needed packages.
-
-# Support Matrix
-
-| Distro | PHP | Liquidsoap | Silan | Works with LT |
-|--------|-----|------------|-------|---------------|
-| Debian 8 'Jessie' | 5.6 (Working) | 1.1.1 (Broken) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | No |
-| Debian 9 'Stretch' | 7.0 (Working) | 1.1.1 (Broken) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | No |
-| Debian 10 'Buster' | 7.3 (Working) | 1.3.3 (Working) | 0.4.0 (Working) | Yes |
-| Ubuntu 16.04 | 7.0 (Working) | 1.1.1-7.2u1 (Working) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | Yes |
-| Ubuntu 18.04 | 7.2 (Working) | 1.1.1-7.2u1 (Working) | 0.3.3 (Working) | Yes |
