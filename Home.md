@@ -9,6 +9,6 @@ LibreTime is a complicated platform and uses a variety of technologies and langu
 As LibreTime is a fork of Airtime, there is much in the documentation to update and that is also [[tracked|Documentation and Screenshot updates]] in this wiki.
 
 # Testing Changes
-Test instances of LibreTime can be easily spun up using [Vagrant](https://www.vagrantup.com/). See the [[setup guide|Vagrant]] to get it set up and working.
+Test instances of LibreTime can be easily spun up using [Vagrant](https://www.vagrantup.com/). See the [[setup guide|Vagrant Developer Setup]] to get it set up and working.
 
 There are [[unit tests]] for some of the PHP and Python code and these are run in Travis CI on every pull request. [Xdebug](https://xdebug.org/) is also useful when working on the PHP code and can be enabled by following [[this guide|How To Enable Xdebug for LibreTime with PhpStorm]].
