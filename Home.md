@@ -6,6 +6,8 @@ The LibreTime code is maintained using [git](https://git-scm.com). LibreTime use
 # Codebase
 LibreTime is a complicated platform and uses a variety of technologies and languages. Most of the interface and business logic is implemented in PHP using the [zf1s framework](https://github.com/zf1s). The back-end audio processing is written in [Python 2](https://python.org) and [liquidsoap](http://liquidsoap.fm) is used for stream and play-out management. The [[documentation]] is built using [mkdocs](http://www.mkdocs.org/). This wiki includes a [[technical overview of LibreTime under the hood]]. It also tracks the [[supported distributions and software versions|Distro Packages]].
 
+As LibreTime is a fork of Airtime, there is much in the documentation to update and that is also [[tracked|Documentation and Screenshot updates]] in this wiki.
+
 # Testing Changes
 Test instances of LibreTime can be easily spun up using [Vagrant](https://www.vagrantup.com/). See the [[setup guide|Vagrant]] to get it set up and working.
 
