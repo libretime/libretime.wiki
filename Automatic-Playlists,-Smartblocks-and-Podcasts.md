@@ -34,5 +34,3 @@ Enjoy the stress free automatic scheduling that LibreTime provides.
 
 ### A few caveats
 At this point on the Calendar your show will still show a Red ! meaning nothing has been scheduled for it. We (the developers) still need to modify the functionality to tell the Calendar page that there is an automatic playlist and thus it won't be empty when the show starts.
-
-Also if you have a big gap of dead air and nothing airing before the automatic playlist is scheduled then the scheduling of the playlist won't happen and thus dead air. This bug has been noticed and a fix coming as soon as the developers spend the time on it the workaround is to never go off the air in the first place. Additionally the scheduling of the automatic playlist will be triggered by actually interacting with the Libretime webpage in any way. See [issue #129](https://github.com/LibreTime/libretime/issues/129) for updates. This paragraph should be deleted once this bug has been fixed.
