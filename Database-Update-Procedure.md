@@ -1,13 +1,14 @@
 LibreTime uses PostgreSQL as the Database engine. In order to track changes to the schema, there are directories under [/airtime_mvc/application/controllers](https://github.com/LibreTime/libretime/tree/master/airtime_mvc/application/controllers) that dictate how to upgrade and downgrade the database schema.
 
-Since LibreTime currently uses the PropelORM v1 there are a number of additional steps that you need to perform every time you want to change the schema. This is located at https://github.com/LibreTime/libretime/blob/master/airtime_mvc/build/schema.xml or in the airtime_mvc/build/schema.xml file. 
+Since LibreTime currently uses the PropelORM v1 there are a number of additional steps that you need to perform every time you want to change the schema. This is located at https://github.com/LibreTime/libretime/blob/master/airtime_mvc/build/schema.xml or in the (airtime_mvc/build/schema.xml)[https://github.com/LibreTime/libretime/tree/master/airtime_mvc/build/schema.xml] file. 
 
-Once you have made a change to this file you need to run propel-gen from inside of the airtime_mvc/build directory  running `../../vendor/bin/propel-gen` should recreate the propel classes to contain your schema change.
+Once you have made a change to this file you need to run propel-gen from inside of the `airtime_mvc/build` directory  running `../../vendor/bin/propel-gen` should recreate the propel classes to contain your schema change.
 
 You will also need to tell the application itself how to upgrade users by adding a new model to [airtime-mvc/application/upgrade/Upgrades.php](https://github.com/LibreTime/libretime/blob/master/airtime_mvc/application/upgrade/Upgrades.php) and translating the schema change directly into postgresql code in a new directory under `airtime_mvc/application/controllers/upgrade_sql/airtime_3.0.0-alpha.VERSIONNUMBER/upgrade.sql` and how to undo the change under `airtime_mvc/application/controllers/downgrade_sql/airtime_3.0.0-alpha.VERSIONNUMBER/downgrade.sql` 
 
 See these lines of code 
-```class AirtimeUpgrader300alpha7 extends AirtimeUpgrader
+```php
+class AirtimeUpgrader300alpha7 extends AirtimeUpgrader
 {
     protected function getSupportedSchemaVersions() {
         return array(
