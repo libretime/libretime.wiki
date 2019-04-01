@@ -23,7 +23,7 @@ class AirtimeUpgrader300alpha7 extends AirtimeUpgrader
 ```
  for an example of the Upgrades.php function that is needed for each database change. You will need to build off of a previous schema version so you might need to refactor a PR a couple of times if other database schemas are merged after you wrote your PR. 
 
-Historically, the project has used the same versioning for the database schema as the LibreTime releases. This made it difficult to keep the database up to date if users were running LibreTime from the tip of git. Thus it was [decided](https://github.com/LibreTime/libretime/pull/776#issuecomment-477288620) to add be more granular with the schema version. Any change that requires modifying the database should include directories under `/airtime_mvc/application/controllers/upgrade_sql/` and `/airtime_mvc/application/controllers/downgrade_sql/` that increment based by a decimal based upon the latest release. 
+Historically, the project has used the same versioning for the database schema as the LibreTime releases. This made it difficult to keep the database up to date if users were running LibreTime from the tip of git. Thus it was [decided](https://github.com/LibreTime/libretime/pull/776#issuecomment-478557387) to add be more granular with the schema version. Any change that requires modifying the database should include directories under `/airtime_mvc/application/controllers/upgrade_sql/` and `/airtime_mvc/application/controllers/downgrade_sql/` that increment by a decimal based upon the latest release. 
 
 For example if we are working on alpha.8 release and a couple of database commits have already been merged and you see 
     public function getNewVersion() {
