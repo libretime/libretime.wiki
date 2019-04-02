@@ -1,4 +1,4 @@
-[Video](https://youtu.be/q9-QXDvhKjI)
+[Video Link](https://youtu.be/q9-QXDvhKjI)
 
 ## Script
 
