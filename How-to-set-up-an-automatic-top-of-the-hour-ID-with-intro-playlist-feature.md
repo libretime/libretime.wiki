@@ -1,6 +1,6 @@
 [Video](https://youtu.be/XCXZyDBf4jc)
 
-* Script
+## Script
 
 Intro: 
 In this LibreTime tutorial I will explain how to use some advanced smartblock features to add random top of the hour station IDs to the beginning of shows with autoloading playlists.
