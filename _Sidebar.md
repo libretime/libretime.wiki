@@ -15,6 +15,7 @@
 * [[Smart Block development]]
 ***
 ## Miscellaneous
+* [[Tutorials]]
 * [[FAQ]]
 * [[Git of Theseus]]
 * [[Silan Installation]]
