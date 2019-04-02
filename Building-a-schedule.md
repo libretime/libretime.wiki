@@ -1,6 +1,6 @@
 [Video](https://youtu.be/ahkvihdRYFI)
 
-* Script
+## Script
 Building a basic schedule with LibreTime tutorial
 Intro: In this tutorial we will show you how to create a broadcast schedule for your station with different shows airing at different times during the week. This is intended for people who are Program Managers for their LibreTime instance as they will have the appropriate permissions to do the tasks assigned on this.
 
