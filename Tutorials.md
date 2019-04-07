@@ -16,4 +16,4 @@ The plan is to integrate this into the main docs page but as these are draft tut
 ## Admin tutorials
 * [[ Installing LibreTime from Git on a stand-alone VPS ]]
 * [[ Securing icecast and customizing stream settings ]]
-* [[ How to install player & calendar widgets on your website ]]
+* [[ How to install player and calendar widgets on your website ]]
