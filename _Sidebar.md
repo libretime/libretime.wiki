@@ -13,7 +13,6 @@
 * [[Documentation and Screenshot updates]]
 * [[Automatic Playlists, Smartblocks and Podcasts]]
 * [[Smart Block development]]
-* [[Tutorials]]
 ***
 ## Miscellaneous
 * [[Tutorials]]
