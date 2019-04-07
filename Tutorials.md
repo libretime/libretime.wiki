@@ -1,5 +1,5 @@
 This page contains links to number of screencast tutorials and their scripts.
-The plan is to integrate this into the main docs page but as these are draft tutorials it will hopefully be a chance for people to provide feedback and corrections.
+The plan is to integrate this into the main docs page but as these are draft tutorials it will hopefully be a chance for people to provide feedback and corrections. Please provide any feedback on this [discourse forum post](https://discourse.libretime.org/t/new-tutorials-available-on-libretime-wiki/270/2)
 
 ## DJ tutorials
 * [[ How to upload and schedule tracks on your show ]]
