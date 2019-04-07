@@ -4,6 +4,7 @@ The plan is to integrate this into the main docs page but as these are draft tut
 ## Admin tutorials
 * [[ Installing LibreTime from Git on a stand-alone VPS ]]
 * [[ Securing icecast and customizing stream settings ]]
+* [[ How to install player & calendar widgets on your website
 ## Program Manager tutorials
 * [[ Building a schedule ]]
 * [[ How to set up an automatic top of the hour ID with intro playlist feature ]]
@@ -13,3 +14,4 @@ The plan is to integrate this into the main docs page but as these are draft tut
 ## DJ tutorials
 * [[ How to upload and schedule tracks on your show ]]
 * [[ How to upload a promo ]]
+* [[ How to livestream with butt ]]
