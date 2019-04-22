@@ -2,7 +2,13 @@ Most time in RelEng is currently spent on the release notes. I also keep an eye 
 
 Once the release notes are ready and I'm confident that everything looks good there are some last minute changes to be done on the release notes like adding emojis to the Colophon part and removing any draft warnings.
 
-The actual release is done through the GitHub web interface by clicking the green publish button.
+The actual release is done through the GitHub web interface by clicking the green publish button. Once the release has been published, the binary is created by running the following commands from my local repo:
+
+```bash
+git pull upstream master --tags
+cd dev_tools/release
+./release.sh 3.0.0-alpha.7 # ./release <release version>
+```
 
 Time permitting the aim is to ship a release roughly every 3 months which leads to the following release schedule.
 
