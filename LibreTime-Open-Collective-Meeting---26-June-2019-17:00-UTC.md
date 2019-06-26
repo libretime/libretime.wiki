@@ -7,3 +7,5 @@
 5. Vote (if appropriate)
 6. AoB
 7. Next Meeting (if appropriate)
+
+# Minutes
