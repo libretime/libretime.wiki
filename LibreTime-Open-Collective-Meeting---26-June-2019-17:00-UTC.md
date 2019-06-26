@@ -1,3 +1,4 @@
+This meeting occurred in #meetings on https://libretime.slack.com/
 # Agenda
 
 1. Welcome
@@ -9,3 +10,15 @@
 7. Next Meeting (if appropriate)
 
 # Minutes
+
+## Present
+
+* @gusaus
+* @robbt
+* @paddatrapper
+
+## Decisions
+
+* LibreTime will create a OpenCollective (action @paddatrapper)
+* The @Libretime/opencollective-adminstrators team will manage this OpenCollective and develop policies around reimbursement in consultation with Maintainers and Contributors
+* Initially the OpenCollective Administrators team will consist of @robbt and @paddatrapper
