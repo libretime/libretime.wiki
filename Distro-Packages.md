@@ -9,7 +9,6 @@ In cases where distros already have a package we prefer to work with the existin
 
 | Distro | PHP | Liquidsoap | Silan | Works with LT |
 |--------|-----|------------|-------|---------------|
-| Debian 8 'Jessie' | 5.6 (Working) | 1.1.1 (Broken) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | No |
 | Debian 9 'Stretch' | 7.0 (Working) | 1.1.1 (Broken) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | No |
 | Debian 10 'Buster' | 7.3 (Working) | 1.3.3 (Working) | 0.4.0 (Working) | Yes |
 | Ubuntu 16.04 'Xenial' | 7.0 (Working) | 1.1.1-7.2u1 (Working) | 0.3.2 (Broken, [works using PPA](https://github.com/LibreTime/libretime/releases#issues-silan-3.0.0-alpha.5)) | Yes |
