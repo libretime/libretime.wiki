@@ -36,7 +36,7 @@ LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
 
 |      | Info |
 | ---- | ---- |
-| Status | Needs bumping in Ubuntu and an `ocaml-ssl` update on CentOS |
+| Status | Needs an `ocaml-ssl` update on CentOS |
 | Debian<sup>1</sup> | [PTS](https://tracker.debian.org/pkg/liquidsoap) |
 | Ubuntu<sup>1</sup> | [launchpad](https://tracker.debian.org/pkg/liquidsoap) |
 | 3rd party .deb |
