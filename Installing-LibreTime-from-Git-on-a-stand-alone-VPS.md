@@ -4,7 +4,7 @@
 
 Intro: Welcome to the Libretime Tutorial series. 
 
-This tutorial will describe how to install LibreTime from from the latest code on github.
+This tutorial will describe how to install LibreTime from the latest code on github.
 
 Before we get started you will need a VPS(virtual private server) or physical server running Ubuntu 18.04. These instructions should also work with Ubuntu 16.04 as well. We are working on supporting the latest version of Debian but there are still some issues with certain packages so we recommend using Ubuntu 18.04 at this point.
 
