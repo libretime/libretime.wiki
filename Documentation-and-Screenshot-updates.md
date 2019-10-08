@@ -7,7 +7,7 @@ Pages in dire need of update:
 * ~[Getting Started](http://libretime.org/manual/getting-started/) - remove info about Registering since we don't do that - and need to update Image assets w/ new screenshots~ (DONE)
 * ~[Settings General](http://libretime.org/manual/preferences/) - refers to settings that don't exist like Soundcloud and e-mail settings~ (DONE)
 * [Users](http://libretime.org/manual/users/) - needs updated screenshots
-* [Media Folders](http://libretime.org/manual/media-folders/) - this functionality doesn't exist in LibreTime should be at least updated w/ a notice and link to PR
+* ~[Media Folders](http://libretime.org/manual/media-folders/) - this functionality doesn't exist in LibreTime should be at least updated w/ a notice and link to PR~
 * [Stream Settings](http://libretime.org/manual/stream-settings/) - at least need to update and remove Scheduled Play as we don't have that feature
 * ~[Support/Feedback](http://libretime.org/manual/support-feedback/) - put info about Fork and links to Github and discourse forum vs. referring to SourceFabric~ (Removed in favour of [Help](http://libretime.org/manual/help/))
 * [Now Playling](http://libretime.org/manual/now-playing/) - needs new screenshots
