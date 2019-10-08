@@ -16,7 +16,6 @@
 * [[Code Analysis]]
 ***
 ## Miscellaneous
-* [[Tutorials]]
 * [[FAQ]]
 * [[Git of Theseus]]
 * [[Silan Installation]]
