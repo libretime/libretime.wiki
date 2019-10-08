@@ -4,9 +4,9 @@ Check your version of silan by running `silan --version`. This should report `0.
 
 If you are on Debian or Ubuntu, run `sudo dpkg -s silan | awk '/Version/ {print $2}'` to show the exact package version you installed. Please include this information if you file bugs concerning silan.
 
-There are multiple workarounds to get silan 0.3.0 or higher. Currently the silan package is in testing as can be seen in the [Debian PTS](https://tracker.debian.org/pkg/silan).
+There are multiple workarounds to get silan 0.3.0 or higher. Currently the silan package is in Debian Buster (Ubuntu 18.04) and above as can be seen in the [Debian PTS](https://tracker.debian.org/pkg/silan).
 
-Until this is sorted you should pre-install silan from a source you trust. If your distro has not updated to 0.3.3 yet you should also help by asking your distros maintainers for a bump.
+If you are running something older, you should re-install silan from a source you trust. If your distro has not updated to 0.3.3 yet you should also help by asking your distros maintainers for a bump.
 
 The following solutions have been reported to work. If they do not work, please note that it is your responsibility to get working silan packages.
 
@@ -29,9 +29,6 @@ echo 'deb http://download.opensuse.org/repositories/home:/hairmare:/silan/Debian
   > /etc/apt/sources.list.d/hairmare_silan.list
 # Ubuntu Xenial
 echo 'deb http://download.opensuse.org/repositories/home:/hairmare:/silan/xUbuntu_16.04 ./' \
-  > /etc/apt/sources.list.d/hairmare_silan.list
-# Ubuntu Trusty (14.04) EOL in April 2019
-echo 'deb http://download.opensuse.org/repositories/home:/hairmare:/silan/Ubuntu_14.10_standard/ ./' \
   > /etc/apt/sources.list.d/hairmare_silan.list
 
 # update local package database
