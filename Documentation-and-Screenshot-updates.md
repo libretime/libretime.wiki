@@ -2,7 +2,7 @@ This is an attempt to create a list of all assets and info on the LibreTime manu
 
 Pages in dire need of update:
 
-* [Features](http://libretime.org/features/) - is all TBD
+* ~[Features](http://libretime.org/features/) - is all TBD~
 * ~[On The Air in 60 seconds](http://libretime.org/manual/on-air-in-60-seconds/) - needs instructions refined for LibreTime~ (DONE)
 * ~[Getting Started](http://libretime.org/manual/getting-started/) - remove info about Registering since we don't do that - and need to update Image assets w/ new screenshots~ (DONE)
 * ~[Settings General](http://libretime.org/manual/preferences/) - refers to settings that don't exist like Soundcloud and e-mail settings~ (DONE)
