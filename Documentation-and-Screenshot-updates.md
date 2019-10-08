@@ -10,15 +10,15 @@ Pages in dire need of update:
 * ~[Media Folders](http://libretime.org/manual/media-folders/) - this functionality doesn't exist in LibreTime should be at least updated w/ a notice and link to PR~
 * [Stream Settings](http://libretime.org/manual/stream-settings/) - at least need to update and remove Scheduled Play as we don't have that feature
 * ~[Support/Feedback](http://libretime.org/manual/support-feedback/) - put info about Fork and links to Github and discourse forum vs. referring to SourceFabric~ (Removed in favour of [Help](http://libretime.org/manual/help/))
-* [Now Playling](http://libretime.org/manual/now-playing/) - needs new screenshots
-* [Add Media](http://libretime.org/manual/add-media/) - needs new screenshots for new UI
-* [Library](http://libretime.org/manual/library/) - needs info on Auto Playlists and smartblock updates (maybe should be easier for find Smart Blocks and Web Streams from main menu vs. hidden under Library)
+* ~[Dashboard](http://libretime.org/manual/dashboard/) - needs new screenshots~
+* ~[Upload](http://libretime.org/manual/upload/) - needs new screenshots for new UI~
+* ~[Library](http://libretime.org/manual/library/) - needs info on Auto Playlists and smartblock updates(maybe should be easier for find Smart Blocks and Web Streams from main menu vs. hidden under Library)~
 * [Calendar](http://libretime.org/manual/calendar/) - UPDATED - could use a little bit more info on automatic playlists
 * [Listen](http://libretime.org/manual/listen/) - probably ok but could use new screenshots
 * ~[Help](http://libretime.org/manual/help/) - needs links to LibreTime~ (DONE)
 * [Recording](http://libretime.org/manual/recording-shows/) - currently not supported by LibreTime - needs info regarding this
-* [Install](http://libretime.org/install/) - should refer to ./install -fiap for most purposes
-* [Preparing Server](http://libretime.org/manual/preparing-the-server/) - need to remove reference to system / and debian squeeze as we don't support that. Possibly add info regarding distro etc.
+* ~[Install](http://libretime.org/install/) - should refer to ./install -fiap for most purposes~
+* ~[Preparing Server](http://libretime.org/manual/preparing-the-server/) - need to remove reference to system / and debian squeeze as we don't support that. Possibly add info regarding distro etc.~
 
 
 Images:
