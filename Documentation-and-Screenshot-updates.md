@@ -19,8 +19,3 @@ Pages in dire need of update:
 * ~[Help](http://libretime.org/manual/help/) - needs links to LibreTime~ (DONE)
 * ~[Install](http://libretime.org/install/) - should refer to ./install -fiap for most purposes~
 * ~[Preparing Server](http://libretime.org/manual/preparing-the-server/) - need to remove reference to system / and debian squeeze as we don't support that. Possibly add info regarding distro etc.~
-
-
-Images:
-* http://libretime.org/manual/what-is-airtime/static/Screenshot540-Now_playing_250.png - page @ http://libretime.org/manual/
-* http://libretime.org/manual/what-is-airtime/static/Screenshot541-Chinese_localization_250.png Internationalization
