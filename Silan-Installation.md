@@ -11,6 +11,15 @@ If you are running something older, you should re-install silan from a source yo
 The following solutions have been reported to work. If they do not work, please note that it is your responsibility to get working silan packages.
 
 # Workarounds
+## LibreTime PPA
+Works for all relevant Ubuntu releases and installs silan `0.4.0-1ltppa2`
+
+```bash
+sudo add-apt-repository ppa:libretime/libretime
+sudo apt-get update
+sudo apt-get install silan
+```
+
 ## Silan from OBS build ([#177 (comment)](https://github.com/LibreTime/libretime/issues/177#issuecomment-299195796))
 Works for all relevant Debian and Ubuntu distros and installs silan `0.3.3~nmu1`.
 
