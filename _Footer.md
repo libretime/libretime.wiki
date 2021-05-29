@@ -1,1 +1,1 @@
-Copyright (c) 2017-2019 LibreTime Community
+Copyright (c) 2017-2021 LibreTime Community
