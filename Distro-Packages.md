@@ -18,7 +18,7 @@ In cases where distros already have a package we prefer to work with the existin
 
 # [silan](https://github.com/x42/silan)
 
-LibreTime Bugs: [~#177~](https://github.com/LibreTime/libretime/issues/177), [~#193~](https://github.com/LibreTime/libretime/issues/193), [~#197~](https://github.com/LibreTime/libretime/issues/197), [#552](https://github.com/LibreTime/libretime/issues/552)
+LibreTime Bugs: [~#177~](https://github.com/LibreTime/libretime/issues/177), [~#193~](https://github.com/LibreTime/libretime/issues/193), [~#197~](https://github.com/LibreTime/libretime/issues/197), [~#552~](https://github.com/LibreTime/libretime/issues/552)
 
 |      | Info |
 | ---- | ---- |
@@ -32,7 +32,7 @@ LibreTime Bugs: [~#177~](https://github.com/LibreTime/libretime/issues/177), [~#
 
 # [liquidsoap](http://liquidsoap.fm/)
 
-LibreTime Bugs: [#192](https://github.com/LibreTime/libretime/issues/192)
+LibreTime Bugs: [~#192~](https://github.com/LibreTime/libretime/issues/192)
 
 |      | Info |
 | ---- | ---- |
