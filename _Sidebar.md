@@ -3,8 +3,6 @@
 ***
 ## Development
 * [[Distro Packages]]
-* [[Automatic Playlists, Smartblocks and Podcasts]]
-* [[Smart Block development]]
 * [[Code Analysis]]
 * [[ Documentation Requirements]]
 ***
