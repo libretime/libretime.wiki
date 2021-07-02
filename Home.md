@@ -8,6 +8,8 @@ LibreTime is a complicated platform and uses a variety of technologies and langu
 
 Updating the PHP dependencies is tricky because LibreTime supports PHP >=5.4. This is because CentOS 7 ships with PHP 5.4. When updating the PHP dependencies, developers must follow [[this guide|PHP Composer Update Procedure]].
 
+This wiki also takes developers through proposing a change to the code base [[here|First Pull Prequest]].
+
 # Testing Changes
 LibreTime uses [pre-commit](https://pre-commit.com/) for managing linting and code-style checks. This is run on GitHub actions on every pull request and can be set up locally as described [[here|pre-commit]]. Test instances of LibreTime can be easily spun up using [Vagrant](https://www.vagrantup.com/). See the [[setup guide|Vagrant Developer Setup]] to get it set up and working.
 
