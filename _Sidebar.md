@@ -10,7 +10,6 @@
 ***
 ## Development Planning
 * [[Distro Packages]]
-* [[Documentation and Screenshot updates]]
 * [[Automatic Playlists, Smartblocks and Podcasts]]
 * [[Smart Block development]]
 * [[Code Analysis]]
