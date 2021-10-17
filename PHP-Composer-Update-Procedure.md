@@ -5,7 +5,7 @@ When an update is required to one of the dependencies (e.g. moving to `dev-maste
 ```bash
 vagrant up centos
 vagrant ssh centos
-cd /vagrant
+cd /vagrant/legacy
 composer update <package>
 exit
 git add composer.lock
