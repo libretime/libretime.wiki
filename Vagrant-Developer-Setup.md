@@ -76,7 +76,7 @@ vagrant up ubuntu-xenial
 If everything works out, you will find LibreTime on [port 8080](http://localhost:8080)
 and Icecast on [port 8000](http://localhost:8000).
 
-You can tweak the following options according to your needs:
+Before provisioning, you may tweak the following options according to your needs:
 
 ```sh
 # Disable port forwarding, ports will only be accessible at 192.168.10.100:* and not on localhost:*.
@@ -86,6 +86,7 @@ export VAGRANT_NO_PORT_FORWARDING=true
 # Increase CPU count or dedicated memory for the vagrant virtual machine. 
 export VAGRANT_CPUS=4
 export VAGRANT_MEMORY=4096
+vagrant up debian-buster
 ```
 
 Once you reach the web setup GUI you can click through it using the default values. To
