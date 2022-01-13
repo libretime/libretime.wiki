@@ -1,5 +1,11 @@
 > Prerequisites: git, [Vagrant](https://vagrantup.com), libvirt or VirtualBox
 
+## (Optional) Setup `apt-cacher-ng` on the host
+
+In order to reduce the downloading time between each vagrant setup, you can install `apt-cacher-ng` on your host. The vagrant machine will automatically detect the apt proxy running on your host and will use it as cache.
+
+If you encounter a `HTTP 502` error while downloading a package, please raise an issue on the bug tracker. See https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=986356 for more details.
+
 ## VirtualBox
 
 You will need to install [VirtualBox](https://www.virtualbox.org) and may want to consider
