@@ -1,4 +1,4 @@
-Welcome to the LibreTime wiki! This contains the documentation useful for developers working on the LibreTime code. The [website](https://libretime.org) hosts all documentation related to using LibreTime and should be consulted if you wish to use LibreTime.
+Welcome to the LibreTime wiki! This is deprecated and is being moved to the [website](https://libretime.org). Any new information should be added there by opening a PR against this repo.
 
 # Git
 The LibreTime code is maintained using [git](https://git-scm.com). LibreTime uses [Github flow](https://guides.github.com/introduction/flow/) with topic branches. This wiki [[describes|Git Workflow]] how to use `git rebase` and `git commit --amend` to ensure that all topic branches are kept up to date with `master` and have a clean commit history.
